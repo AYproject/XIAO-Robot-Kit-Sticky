@@ -1,34 +1,39 @@
 # Sticky × XIAO Robot Kit
 
-中文 | [English](README_EN.md)
+English | [中文](README_CN.md)
 
-![Sticky × XIAO Robot Kit 实机效果](docs/preview/sticky-robot-demo.jpg)
+![Sticky × XIAO Robot Kit Demo](docs/preview/sticky-robot-demo.jpg)
 
-reTerminal Sticky 通过 BLE 直连发布会版机甲小车。Sticky 提供触控遥控、预设动作和按住 AI 键说中文命令三种入口。运行时由两台设备独立完成控制和识别。
+reTerminal Sticky connects directly over BLE to the production XIAO Robot Kit mecha rover. The controller Sticky provides three control modes — touch remote driving, preset actions, and hold-to-talk offline Chinese voice commands — while a second vertically mounted Sticky serves as the expressive mecha robot head. All control, expression rendering, and voice recognition run standalone on the devices.
 
-| 工程 | 连线 | 编译环境 |
+| Project | Connection | Build Environment |
 | --- | --- | --- |
-| `sticky_controller` | 遥控端 Sticky USB，当前 `COM37` | ESP-IDF v5.4.4，ESP32-S3，32 MB Flash、8 MB PSRAM |
-| `sticky_head` | 机甲头部 Sticky USB，当前 `COM38` | ESP-IDF v5.4.4，ESP32-S3，32 MB Flash、8 MB PSRAM |
-| `robot_firmware` | XIAO USB，当前 `COM36` | ESP-IDF v6.0.2，ESP32-S3 Plus，16 MB Flash、8 MB PSRAM |
+| `sticky_controller` | Controller Sticky USB (currently `COM37`) | ESP-IDF v5.4.4, ESP32-S3, 32 MB Flash, 8 MB PSRAM |
+| `sticky_head` | Mecha Head Sticky USB (currently `COM38`) | ESP-IDF v5.4.4, ESP32-S3, 32 MB Flash, 8 MB PSRAM |
+| `robot_firmware` | XIAO Robot Kit USB (currently `COM36`) | ESP-IDF v6.0.2, ESP32-S3 Plus, 16 MB Flash, 8 MB PSRAM |
 
-## 使用
+## Usage
 
-1. 给 Sticky 和小车供电。Sticky 自动寻找 `XIAO-Robot-Kit-F0B2`，协议握手成功后显示 **Connected**。换车时先通过小车 USB Shell 执行 `btname show`，再在 Sticky 的 `idf.py menuconfig` → **Sticky Robot** 设置对应的完整名称。
-2. **Remote** 中按住方向键驱动，松手或移出方向键范围即停车。直行三档为 70%、80%、90% PWM（转向 68%、75%、82%），默认低档。**Actions** 中点击动作卡片，底栏先显示 **Executing**，再显示小车反馈的执行结果。
-3. 按住侧边 **AI** 键，听到短提示音后说一条命令，例如「挥手」「前进」或「停止」。松开进入识别。语音中的前进、后退、转向调用小车原有的定长预设；触控方向键提供持续控制。
-4. 三页顶部右侧均提供 **STOP** 和 **Portrait / Landscape** 手动横竖屏切换按钮（默认 800 × 480 横屏，可切换为 480 × 800 竖屏）。切换前自动结束方向操控，切换后需重新按下方向键行驶。侧边上下键切换页面。首次动作测试应架空车轮，给舵机留出空间。落地测试前由现场人员确认环境。
-5. **机甲头部 Sticky（`sticky_head`，COM38）**：竖屏装入小车前胸支架即可作为机器人面部显示器（默认 480 × 800 黑底白眼机甲面罩风格）。板载 6 轴 IMU 自动感知小车加速、左/右转向、旋转晕眩、跳舞晃动及拿起/撞击并联动表情与蜂鸣器拟声音效；支持摸额头（开心/爱心）、戳眼睛（惊讶/眨眼/生气）、轻点下巴（派对/墨镜）等触控互动；屏幕下方提供支架免遮挡的 `< / AUTO·LOCK / FLIP(180°) / >` 触控条，点击顶栏左侧可静音、顶栏右侧（或短按侧边 AI 键）可切换黑底/白底主题，侧边上下键也可切换表情。
-6. **两台 Sticky 开关机**：**长按侧边下键（`DOWN`）3 秒**关机（遥控端关机前自动停车并断开 BLE；拔掉 USB 时彻底切断 3.3 V 电源轨，插着 USB 时进入深度睡眠并在后台保持电池充电）。**短按侧边中间 AI / OK 键**（约 0.5–1 秒）即可开机或从 USB 休眠唤醒；插入 USB-C 也会自动上电。
+1. **Power & Pairing**: Power on the controller Sticky and the Robot Kit. Sticky automatically scans for `XIAO-Robot-Kit-F0B2` and displays **Connected** once the protocol handshake completes. To pair with another rover, run `btname show` in the rover's USB Shell and set the exact device name in Sticky via `idf.py menuconfig` → **Sticky Robot**.
+2. **Remote & Actions**: On the **Remote** page, press and hold the directional buttons to drive; releasing or sliding off immediately stops the rover. Straight drive tiers are **70% / 80% / 90% PWM** (turning **68% / 75% / 82% PWM**), defaulting to Low. On the **Actions** page, tap an action card — the footer displays **Executing** and then updates with the rover's completion status.
+3. **Offline Voice Control**: Press and hold the side **AI** button, wait for the short beep, and speak a Chinese command such as "挥手" (Wave), "前进" (Forward), or "停止" (Stop), then release to recognize. Voice movement commands trigger the rover's fixed-duration presets, whereas touch buttons provide continuous driving.
+4. **Landscape / Portrait Switching & Safety**: All three pages include **STOP** and **Portrait / Landscape** toggle buttons in the top-right bar (default `800 × 480` landscape, switchable to `480 × 800` portrait). Switching orientation automatically stops any active drive command, requiring a fresh press to drive again. Use the side UP/DOWN keys to switch pages. Always lift the wheels off the ground for initial motion testing and ensure clear space for the servo arms before floor testing.
+5. **Mecha Head Sticky (`sticky_head`, COM38)**: Mount vertically in the rover's chest cradle as the robot's face display (default `480 × 800` dark visor style). The onboard 6-axis IMU automatically reacts to acceleration, left/right turns, spinning dizziness, dancing motion, and lifts/impacts with synchronized vector expressions and buzzer sound effects. Supports touch interactions: pet the forehead (happy/love), poke the eyes (surprised/blink/angry), or tap the chin (party/cool). A cradle-safe bottom bar provides `< / AUTO·LOCK / FLIP(180°) / >` controls; tap top-left to mute, tap top-right (or short-press the side AI key) to toggle dark/light theme, and use the side UP/DOWN keys to browse expressions.
+6. **Power Off & Wake (Both Stickys)**: **Long-press the side DOWN key for 3 seconds** to power off (the controller Sticky automatically sends `STOP` and disconnects BLE first; on battery power it cuts the 3.3 V power rail via hardware latch, and on USB power it enters deep sleep while keeping BQ25616 battery charging active). **Short-press the side middle AI / OK key** (~0.5–1 s) to power on or wake from USB sleep; plugging in USB-C also powers the device on.
 
-## 重建与烧录
+## Building & Flashing
 
-分别激活表中对应版本的 ESP-IDF。Windows 如遇工程路径限制，将两个固件目录、`shared_protocol` 和 `tools` 一起复制到同一个无空格、纯英文父目录，再执行 `tools/build.ps1 -Firmware Robot` 或 `tools/build.ps1 -Firmware Sticky`。固件分别生成在各自的 `build` 目录。
+Activate the corresponding ESP-IDF version listed in the table above. On Windows, if your project path contains spaces or non-ASCII characters, copy the firmware directories together with `shared_protocol` and `tools` into a space-free ASCII parent directory, then run `tools/build.ps1 -Firmware Robot` or `tools/build.ps1 -Firmware Sticky`. Built binaries are generated inside each project's `build` directory.
 
-- **Robot Kit**。发布会固件的分区表一致时使用 `idf.py -p COM36 app-flash`，只写 `factory` 应用分区。确认现场版本及分区布局，再选择烧录方式。
-- **Sticky**。使用 `idf.py -p COM37 flash` 写入应用、分区表和 `model`。完整烧录必须包含语音模型。使用 `idf.py -p COM37 monitor` 查看启动及连接日志。
-- 发布目录保留已构建固件和分区地址。使用带有 esptool 5.x 的 Python 运行 `tools/flash_demo.py robot --port COM36` 或 `tools/flash_demo.py sticky --port COM37 --baud 460800` 直接烧录。需要保留原始 Flash 时可加 `--backup-first`。基线启动日志、测试结果和烧录验证按设备记录在 `docs`。
+- **Robot Kit**: When the partition table matches the production baseline, use `idf.py -p COM36 app-flash` to update only the `factory` app partition. Verify the on-device firmware and partition layout before choosing between `app-flash` and full `flash`.
+- **Sticky Controller**: Use `idf.py -p COM37 flash` for a full flash (app, partition table, and `model` voice partition) or `idf.py -p COM37 app-flash` when preserving the existing `srmodels.bin` partition. Use `idf.py -p COM37 monitor` to inspect boot and BLE logs.
+- **Prebuilt Binaries**: Packaged firmware images and partition offsets are stored under `firmware/`. With Python and `esptool 5.x`, run `tools/flash_demo.py robot --port COM36` or `tools/flash_demo.py sticky --port COM37 --baud 460800` to flash directly (pass `--backup-first` to back up original flash first). Baseline boot logs, test outputs, and verification records are stored in `docs/`.
 
-更多内容见 [实机联调记录](docs/verification.md)、[架构与测试](docs/architecture.md)、[协议与动作表](shared_protocol/README.md)、[拍摄脚本](docs/demo-video.md) 和 [Wiki Application 初稿](docs/wiki-application.md)。
+## Documentation
 
-接续开发见 [横竖屏与 Remote 调速交接](docs/handoff.md)。
+- [Verification & Bench Log](docs/verification.md)
+- [Architecture & Testing](docs/architecture.md)
+- [BLE Protocol & Action Table](shared_protocol/README.md)
+- [Demo Video Script](docs/demo-video.md)
+- [Wiki Application Draft](docs/wiki-application.md)
+- [Handoff Notes](docs/handoff.md)
