@@ -1,0 +1,29 @@
+
+robot>  btname show
+BLE name: XIAO-Robot-Kit-F0B2 (default from MAC)
+MAC-derived default: XIAO-Robot-Kit-F0B2
+robot>  status
+Firmware v1.0
+Motor mapping (GC9112 IN1/IN2):
+  M1 LEFT (J8)  : IN1=GPIO2 IN2=GPIO3, polarity=normal, command=0%
+  M2 RIGHT (J9) : IN1=GPIO11 IN2=GPIO12, polarity=inverted, command=0%
+Safety timeout: disabled; use stop or disconnect BLE
+Speed PID: idle
+Chassis action: idle
+Spin IMU calibration: saved
+Encoders:
+  M1 RIGHT encoder (A=GPIO4 B=GPIO41, pull-up): count=0
+  M2 LEFT  encoder (A=GPIO13 B=GPIO9, pull-up): count=0
+Battery: 8.411 V (8411 mV); ADC GPIO10 raw=2288 1941 mV
+Servos:
+  SERVO1 RIGHT (J1)  (GPIO42): 0 deg
+  SERVO2 LEFT (J5)   (GPIO8): 180 deg
+Arm action: idle
+IMU: LSM6DS3TR-C ready, WHO_AM_I=0x6A
+  I2C0 GPIO5(SDA) GPIO6(SCL), address 0x6A, 400 kHz
+  accel: 104 Hz, +/-2 g; gyro: 104 Hz, +/-500 dps
+  INT1 is not routed to ESP32 on this board revision; polling is active
+IMU heater: temp=40.093 C, filtered=40.021 C, target=40.000 C, duty=20.4%
+IMU spin log: stopped, 0/1200 samples
+BLE device: XIAO-Robot-Kit-F0B2 (default from MAC)
+robot>  

@@ -1,0 +1,99 @@
+ad�ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0x1 (POWERON),boot:0xa (SPI_FAST_FLASH_BOOT)
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fce2810,len:0x1564
+load:0x403c8700,len:0x4
+load:0x403c8704,len:0xd24
+load:0x403cb700,len:0x2ed4
+entry 0x403c8928
+I (27) boot: ESP-IDF HEAD-HASH-NOTFOUND 2nd stage bootloader
+I (27) boot: compile time Dec  9 2026 16:31:10
+I (27) boot: Multicore bootloader
+I (28) boot: chip revision: v0.2
+I (31) boot: efuse block revision: v1.4
+I (34) boot.esp32s3: Boot SPI Speed : 80MHz
+I (38) boot.esp32s3: SPI Mode       : DIO
+I (42) boot.esp32s3: SPI Flash Size : 32MB
+I (46) boot: Enabling RNG early entropy source...
+I (50) boot: Partition Table:
+I (53) boot: ## Label            Usage          Type ST Offset   Length
+I (59) boot:  0 nvs              WiFi data        01 02 00009000 00006000
+I (66) boot:  1 phy_init         RF data          01 01 0000f000 00001000
+I (72) boot:  2 factory          factory app      00 00 00010000 00400000
+I (79) boot: End of partition table
+I (82) esp_image: segment 0: paddr=00010020 vaddr=3c030020 size=118c8h ( 71880) map
+I (102) esp_image: segment 1: paddr=000218f0 vaddr=3fc97500 size=0358ch ( 13708) load
+I (105) esp_image: segment 2: paddr=00024e84 vaddr=40374000 size=0b194h ( 45460) load
+I (116) esp_image: segment 3: paddr=00030020 vaddr=42000020 size=2dbf8h (187384) map
+I (149) esp_image: segment 4: paddr=0005dc20 vaddr=4037f194 size=082ech ( 33516) load
+I (157) esp_image: segment 5: paddr=00065f14 vaddr=50000000 size=0001ch (    28) load
+I (165) boot: Loaded app from partition at offset 0x10000
+I (165) boot: Disabling RNG early entropy source...
+I (175) octal_psram: vendor id    : 0x0d (AP)
+I (175) octal_psram: dev id       : 0x02 (generation 3)
+I (175) octal_psram: density      : 0x03 (64 Mbit)
+I (177) octal_psram: good-die     : 0x01 (Pass)
+I (182) octal_psram: Latency      : 0x01 (Fixed)
+I (186) octal_psram: VCC          : 0x01 (3V)
+I (190) octal_psram: SRF          : 0x01 (Fast Refresh)
+I (195) octal_psram: BurstType    : 0x01 (Hybrid Wrap)
+I (200) octal_psram: BurstLen     : 0x01 (32 Byte)
+I (204) octal_psram: Readlatency  : 0x02 (10 cycles@Fixed)
+I (209) octal_psram: DriveStrength: 0x00 (1/1)
+I (214) MSPI Timing: PSRAM timing tuning index: 4
+I (218) esp_psram: Found 8MB PSRAM device
+I (222) esp_psram: Speed: 80MHz
+I (225) cpu_start: Multicore app
+I (654) esp_psram: SPI SRAM memory test OK
+I (662) cpu_start: GPIO 44 and 43 are used as console UART I/O pins
+I (663) cpu_start: Pro cpu start user code
+I (663) cpu_start: cpu freq: 160000000 Hz
+I (664) app_init: Application information:
+I (668) app_init: Project name:     sticky_robot_head
+I (673) app_init: App version:      1
+I (676) app_init: Compile time:     Dec  9 2026 16:30:40
+I (681) app_init: ELF file SHA256:  0367c0864...
+I (686) app_init: ESP-IDF:          HEAD-HASH-NOTFOUND
+I (691) efuse_init: Min chip rev:     v0.0
+I (694) efuse_init: Max chip rev:     v0.99 
+I (698) efuse_init: Chip rev:         v0.2
+I (702) heap_init: Initializing. RAM available for dynamic allocation:
+I (709) heap_init: At 3FC9B7D0 len 0004DF40 (311 KiB): RAM
+I (714) heap_init: At 3FCE9710 len 00005724 (21 KiB): RAM
+I (719) heap_init: At 3FCF0000 len 00008000 (32 KiB): DRAM
+I (724) heap_init: At 600FE000 len 00001FE8 (7 KiB): RTCRAM
+I (729) esp_psram: Adding pool of 8192K of PSRAM memory to heap allocator
+I (737) spi_flash: detected chip: winbond
+I (740) spi_flash: flash io: dio
+I (743) sleep_gpio: Configure to isolate all GPIO pins in sleep state
+I (749) sleep_gpio: Enable automatic switching of GPIO sleep configuration
+I (756) main_task: Started on CPU0
+I (759) esp_psram: Reserving pool of 32K of internal memory for DMA/internal allocations
+I (767) main_task: Calling app_main()
+I (776) gpio: GPIO[45]| InputEn: 0| OutputEn: 1| OpenDrain: 0| Pullup: 0| Pulldown: 0| Intr:0 
+I (778) gpio: GPIO[46]| InputEn: 0| OutputEn: 1| OpenDrain: 0| Pullup: 0| Pulldown: 0| Intr:0 
+I (886) gpio: GPIO[8]| InputEn: 0| OutputEn: 1| OpenDrain: 0| Pullup: 0| Pulldown: 0| Intr:0 
+I (886) gpio: GPIO[10]| InputEn: 0| OutputEn: 1| OpenDrain: 0| Pullup: 0| Pulldown: 0| Intr:0 
+I (992) sticky_sht40: Initialized: I2C address=0x44, clock=400000 Hz
+I (992) gpio: GPIO[47]| InputEn: 0| OutputEn: 1| OpenDrain: 0| Pullup: 0| Pulldown: 0| Intr:0 
+I (1096) gpio: GPIO[16]| InputEn: 0| OutputEn: 1| OpenDrain: 0| Pullup: 0| Pulldown: 0| Intr:0 
+I (1096) gpio: GPIO[17]| InputEn: 0| OutputEn: 1| OpenDrain: 0| Pullup: 0| Pulldown: 0| Intr:0 
+I (1102) gpio: GPIO[18]| InputEn: 1| OutputEn: 0| OpenDrain: 0| Pullup: 0| Pulldown: 0| Intr:0 
+I (1142) sticky_display: Detected e-paper controller: SSD1677
+I (1156) sticky_sht40: Read success: temperature=27.89 C, humidity=69.11 %
+I (1156) sticky_display: Waveform temperature: SHT40 27.9 C
+I (1158) sticky_head: Mecha Head online (480x800 Dark Visor, Auto IMU + Touch)
+I (1159) gpio: GPIO[5]| InputEn: 1| OutputEn: 0| OpenDrain: 0| Pullup: 1| Pulldown: 0| Intr:0 
+I (1172) button: IoT Button Version: 4.1.6
+I (1175) sticky_battery: Initialized: I2C address=0x55
+I (1181) gpio: GPIO[6]| InputEn: 1| OutputEn: 0| OpenDrain: 0| Pullup: 1| Pulldown: 0| Intr:0 
+I (1182) sticky_battery: Read success: 3%
+I (1194) gpio: GPIO[4]| InputEn: 1| OutputEn: 0| OpenDrain: 0| Pullup: 1| Pulldown: 0| Intr:0 
+I (1202) gpio: GPIO[42]| InputEn: 0| OutputEn: 1| OpenDrain: 0| Pullup: 0| Pulldown: 0| Intr:0 
+I (1203) sticky_sht40: Read success: temperature=27.89 C, humidity=69.11 %
+I (1792) head_input: GT911 ready: sensor=480x800 addr=0x14
+I (1874) head_imu: LSM6DS3TR-C 6-axis IMU ready (WHO_AM_I=0x6A)
+I (1874) main_task: Returned from app_main()
+I (2174) head_imu: Calibrated bias=(1.7,-4.9,-0.5) dps, g=(0.01,-0.00,1.00)

@@ -1,0 +1,21 @@
+esptool v5.7.0
+Serial port COM37:
+NOTE: Pre-connection option "no-reset" was selected. Connection may fail if the chip is not in bootloader or flasher stub mode.
+Connecting...
+Connected to ESP32-S3 on COM37:
+Chip type:          ESP32-S3 (QFN56) (revision v0.2)
+Features:           Wi-Fi, BT 5 (LE), Dual Core + LP Core, 240MHz, Embedded PSRAM 8MB (AP_3v3)
+Crystal frequency:  40MHz
+MAC:                e8:3d:c1:fc:79:a0
+
+
+Enabling default SPI flash mode...
+Flash Memory Information:
+=========================
+Manufacturer: ef
+Device: 4019
+Detected flash size: 32MB
+Flash type set in eFuse: quad (4 data lines)
+Flash voltage set by eFuse: 3.3V
+
+Hard resetting via RTS pin...

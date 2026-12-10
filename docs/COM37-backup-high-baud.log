@@ -1,0 +1,72 @@
+esptool v5.7.0
+Serial port COM37:
+Connecting....
+Connected to ESP32-S3 on COM37:
+Chip type:          ESP32-S3 (QFN56) (revision v0.2)
+Features:           Wi-Fi, BT 5 (LE), Dual Core + LP Core, 240MHz, Embedded PSRAM 8MB (AP_3v3)
+Crystal frequency:  40MHz
+MAC:                e8:3d:c1:fc:79:a0
+
+Uploading stub flasher...
+Running stub flasher...
+Stub flasher running.
+Changing baud rate to 2000000...
+Changed.
+
+Security Information:
+=====================
+Flags: 0x00000000 (0b0)
+Key Purposes: (0, 0, 0, 0, 0, 0, 12)
+  BLOCK_KEY0 - USER/EMPTY
+  BLOCK_KEY1 - USER/EMPTY
+  BLOCK_KEY2 - USER/EMPTY
+  BLOCK_KEY3 - USER/EMPTY
+  BLOCK_KEY4 - USER/EMPTY
+  BLOCK_KEY5 - USER/EMPTY
+Chip ID: 9
+API Version: 0
+Secure Boot: Disabled
+Flash Encryption: Disabled
+SPI Boot Crypt Count (SPI_BOOT_CRYPT_CNT): 0x0
+
+Hard resetting via RTS pin...
+Reading the original 32 MiB flash to C:\Users\seeed\Desktop\Sticky Robot\StickyRobotDemo\backups\sticky-COM37-20261209-145031.bin
+esptool v5.7.0
+Serial port COM37:
+Connecting....
+Connected to ESP32-S3 on COM37:
+Chip type:          ESP32-S3 (QFN56) (revision v0.2)
+Features:           Wi-Fi, BT 5 (LE), Dual Core + LP Core, 240MHz, Embedded PSRAM 8MB (AP_3v3)
+Crystal frequency:  40MHz
+MAC:                e8:3d:c1:fc:79:a0
+
+Uploading stub flasher...
+Running stub flasher...
+Stub flasher running.
+Changing baud rate to 2000000...
+Changed.
+
+Configuring flash size...
+Reading from 0x00001000                                  0.0% 4.00kB/32.00MB [0s] 
+Reading from 0x00002000                                  0.0% 8.00kB/32.00MB [0s] 
+Reading from 0x00003000                                  0.0% 12.00kB/32.00MB [0s] 
+Reading from 0x00004000                                  0.0% 16.00kB/32.00MB [0s] 
+Reading from 0x00005000                                  0.1% 20.00kB/32.00MB [0s] 
+Reading from 0x00006000                                  0.1% 24.00kB/32.00MB [0s] 
+Traceback (most recent call last):
+Reading from 0x00007000                                  0.1% 28.00kB/32.00MB [0s] 
+Reading from 0x00008000                                  0.1% 32.00kB/32.00MB [0s] 
+
+Hard resetting via RTS pin...
+
+ERROR: A fatal error occurred: Corrupt data, expected 0x1000 bytes but received 0xec0 bytes.
+  File "C:\Users\seeed\Desktop\Sticky Robot\StickyRobotDemo\tools\flash_demo.py", line 78, in <module>
+    original = backup(args)
+               ^^^^^^^^^^^^
+  File "C:\Users\seeed\Desktop\Sticky Robot\StickyRobotDemo\tools\flash_demo.py", line 38, in backup
+    esptool(args, "read-flash", "0", hex(args.capacity), path, echo=False)
+  File "C:\Users\seeed\Desktop\Sticky Robot\StickyRobotDemo\tools\flash_demo.py", line 25, in esptool
+    result.check_returncode()
+  File "C:\Users\seeed\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\subprocess.py", line 502, in check_returncode
+    raise CalledProcessError(self.returncode, self.args, self.stdout,
+subprocess.CalledProcessError: Command '['C:\\Users\\seeed\\AppData\\Local\\Temp\\sticky-tools\\python_env\\idf6.0_py3.12_env\\Scripts\\python.exe', '-m', 'esptool', '--chip', 'esp32s3', '--port', 'COM37', '--baud', '2000000', 'read-flash', '0', '0x2000000', 'C:\\Users\\seeed\\Desktop\\Sticky Robot\\StickyRobotDemo\\backups\\sticky-COM37-20261209-145031.bin']' returned non-zero exit status 2.

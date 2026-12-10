@@ -1,0 +1,41 @@
+=== Session 1: Handshake, Over-Limit Rejection, 3 Tiers x 4 Directions, STOP, Lease Timeout, Wave ===
+Handshake: V|1
+Over-limit D|1|91|70 -> E|1|5
+Over-limit D|2|-70|-91 -> E|2|5
+Low  FWD   (+70/+70): K|3 -> 3x120ms -> F|4|0, enc=(0, 0)->(1608, 2848), after_cmd=(0, 0), ok=True
+Low  REV   (-70/-70): K|5 -> 3x120ms -> F|6|0, enc=(0, 0)->(-2102, -2996), after_cmd=(0, 0), ok=True
+Low  LEFT  (-68/+68): K|7 -> 3x120ms -> F|8|0, enc=(0, 0)->(-1096, 2899), after_cmd=(0, 0), ok=True
+Low  RIGHT (+68/-68): K|9 -> 3x120ms -> F|10|0, enc=(0, 0)->(1651, -2851), after_cmd=(0, 0), ok=True
+Med  FWD   (+80/+80): K|11 -> 3x120ms -> F|12|0, enc=(0, 0)->(3821, 4028), after_cmd=(0, 0), ok=True
+Med  REV   (-80/-80): K|13 -> 3x120ms -> F|14|0, enc=(0, 0)->(-3047, -3713), after_cmd=(0, 0), ok=True
+Med  LEFT  (-75/+75): K|15 -> 3x120ms -> F|16|0, enc=(0, 0)->(-2870, 3404), after_cmd=(0, 0), ok=True
+Med  RIGHT (+75/-75): K|17 -> 3x120ms -> F|18|0, enc=(0, 0)->(3098, -3467), after_cmd=(0, 0), ok=True
+High FWD   (+90/+90): K|19 -> 3x120ms -> F|20|0, enc=(0, 0)->(4860, 4954), after_cmd=(0, 0), ok=True
+High REV   (-90/-90): K|21 -> 3x120ms -> F|22|0, enc=(0, 0)->(-4303, -4487), after_cmd=(0, 0), ok=True
+High LEFT  (-82/+82): K|23 -> 3x120ms -> F|24|0, enc=(0, 0)->(-3593, 3934), after_cmd=(0, 0), ok=True
+High RIGHT (+82/-82): K|25 -> 3x120ms -> F|26|0, enc=(0, 0)->(3554, -3900), after_cmd=(0, 0), ok=True
+Lease timeout test D|27|70|70 -> F|27|2 in 514 ms, enc=(2171, 2293), after_cmd=(0, 0)
+Wave action A|28|1 -> K|28 -> F|28|0
+
+=== Session 2: Disconnect Stop, Stationary Reconnect & tools/bench_ble.py --wheels-lifted --wave ===
+Started D|1|70|70, exiting BleakClient to disconnect...
+Post-disconnect (3.49s): disconnected_log=True, motor_cmd=(0, 0)
+Reconnect check: handshake=V|1, motor_cmd=(0, 0)
+PASS: disconnect stop and stationary reconnect verified!
+> RV1
+< V|1
+> D|1|91|70
+< E|1|5
+> D|2|70|70
+< K|2
+> D|2|70|70
+> S|3
+< F|3|0
+> D|4|-70|-70
+< K|4
+< F|4|2
+> A|5|1
+< K|5
+< F|5|0
+> S|6
+< F|6|0

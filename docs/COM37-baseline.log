@@ -1,0 +1,3 @@
+time: no time zone set, so the weather's: <GMT+8>-8:00
+weather: 20.3 C, code 82, 5 days
+screen: partial refresh in 536 ms: ESP_OK

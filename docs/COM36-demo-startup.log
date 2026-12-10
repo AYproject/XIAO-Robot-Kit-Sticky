@@ -1,0 +1,40 @@
+I (105718) ble_motor: Notifications disabled for handle=16
+W (105718) ble_motor: Central disconnected (reason=520); motors stopped
+I (105718) NimBLE: GAP procedure initiated: advertise; 
+I (105718) NimBLE: disc_mode=2
+I (105718) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=0 adv_itvl_max=0
+I (105718) NimBLE: 
+
+I (105728) ble_motor: Advertising as XIAO-Robot-Kit-F0B2 (general discoverable, connectable)
+I (108828) ble_motor: Central connected (handle=1)
+I (109298) ble_motor: Notifications enabled for handle=16
+I (109388) ble_motor: Sticky protocol: V|1
+I (109388) NimBLE: GATT procedure initiated: notify; 
+I (109388) NimBLE: att_handle=16
+
+
+robot>  status
+Firmware v1.0
+Motor mapping (GC9112 IN1/IN2):
+  M1 LEFT (J8)  : IN1=GPIO2 IN2=GPIO3, polarity=normal, command=0%
+  M2 RIGHT (J9) : IN1=GPIO11 IN2=GPIO12, polarity=inverted, command=0%
+Sticky V1 drive lease: 450 ms; USB and legacy BLE use explicit stop
+Speed PID: idle
+Chassis action: idle
+Spin IMU calibration: saved
+Encoders:
+  M1 RIGHT encoder (A=GPIO4 B=GPIO41, pull-up): count=0
+  M2 LEFT  encoder (A=GPIO13 B=GPIO9, pull-up): count=0
+Battery: 8.411 V (8411 mV); ADC GPIO10 raw=2288 1941 mV
+Servos:
+  SERVO1 RIGHT (J1)  (GPIO42): off
+  SERVO2 LEFT (J5)   (GPIO8): off
+Arm action: idle
+IMU: LSM6DS3TR-C ready, WHO_AM_I=0x6A
+  I2C0 GPIO5(SDA) GPIO6(SCL), address 0x6A, 400 kHz
+  accel: 104 Hz, +/-2 g; gyro: 104 Hz, +/-500 dps
+  INT1 is not routed to ESP32 on this board revision; polling is active
+IMU heater: temp=40.101 C, filtered=40.000 C, target=40.000 C, duty=15.6%
+IMU spin log: stopped, 0/1200 samples
+BLE device: XIAO-Robot-Kit-F0B2 (default from MAC)
+robot>  

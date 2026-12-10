@@ -1,0 +1,21 @@
+I (130490) NimBLE: GAP procedure initiated: discovery; 
+I (130490) NimBLE: own_addr_type=0 filter_policy=0 passive=0 limited=0 filter_duplicates=0 
+I (130492) NimBLE: duration=5000ms
+I (130495) NimBLE: 
+
+I (135998) NimBLE: GAP procedure initiated: discovery; 
+I (135999) NimBLE: own_addr_type=0 filter_policy=0 passive=0 limited=0 filter_duplicates=0 
+I (136001) NimBLE: duration=5000ms
+I (136004) NimBLE: 
+
+I (139831) sticky_battery: Read success: 100% (4197 mV, +62.5 mA, ext_pwr=1)
+I (141508) NimBLE: GAP procedure initiated: discovery; 
+I (141508) NimBLE: own_addr_type=0 filter_policy=0 passive=0 limited=0 filter_duplicates=0 
+I (141510) NimBLE: duration=5000ms
+I (141513) NimBLE: 
+
+I (147017) NimBLE: GAP procedure initiated: discovery; 
+I (147018) NimBLE: own_addr_type=0 filter_policy=0 passive=0 limited=0 filter_duplicates=0 
+I (147020) NimBLE: duration=5000ms
+I (147023) NimBLE: 
+

@@ -1,0 +1,5 @@
+menu "Sticky Robot"
+    config STICKY_ROBOT_NAME
+        string "Exact Robot Kit BLE name"
+        default "XIAO-Robot-Kit-F0B2"
+endmenu

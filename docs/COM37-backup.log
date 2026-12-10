@@ -1,0 +1,48 @@
+esptool v5.7.0
+Serial port COM37:
+Connecting....
+Connected to ESP32-S3 on COM37:
+Chip type:          ESP32-S3 (QFN56) (revision v0.2)
+Features:           Wi-Fi, BT 5 (LE), Dual Core + LP Core, 240MHz, Embedded PSRAM 8MB (AP_3v3)
+Crystal frequency:  40MHz
+MAC:                e8:3d:c1:fc:79:a0
+
+Uploading stub flasher...
+Running stub flasher...
+Stub flasher running.
+Changing baud rate to 1500000...
+Changed.
+
+Security Information:
+=====================
+Flags: 0x00000000 (0b0)
+Key Purposes: (0, 0, 0, 0, 0, 0, 12)
+  BLOCK_KEY0 - USER/EMPTY
+  BLOCK_KEY1 - USER/EMPTY
+  BLOCK_KEY2 - USER/EMPTY
+  BLOCK_KEY3 - USER/EMPTY
+  BLOCK_KEY4 - USER/EMPTY
+  BLOCK_KEY5 - USER/EMPTY
+Chip ID: 9
+API Version: 0
+Secure Boot: Disabled
+Flash Encryption: Disabled
+SPI Boot Crypt Count (SPI_BOOT_CRYPT_CNT): 0x0
+
+Hard resetting via RTS pin...
+Reading the original 32 MiB flash to C:\Users\seeed\Desktop\Sticky Robot\StickyRobotDemo\backups\sticky-COM37-20261209-145308.bin
+Connecting....
+Detecting chip type... ESP32-S3
+Uploading stub flasher...
+Running stub flasher...
+Stub flasher running.
+Changing baud rate to 1500000...
+Changed.
+Verified 1,048,576/33,554,432 bytes
+Verified 2,097,152/33,554,432 bytes
+Verified 3,145,728/33,554,432 bytes
+Verified 4,194,304/33,554,432 bytes
+Verified 5,242,880/33,554,432 bytes
+Verified 6,291,456/33,554,432 bytes
+Verified 7,340,032/33,554,432 bytes
+Verified 8,388,608/33,554,432 bytes

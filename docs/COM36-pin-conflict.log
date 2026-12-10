@@ -1,0 +1,55 @@
+I (628) main_task: Calling app_main()
+I (628) robot_chassis: Starting RobotPhone chassis controller, firmware v1.0
+I (648) motor_ctrl: Two GC9112 motor channels initialized at 20000 Hz PWM
+I (648) encoder: Two quadrature encoders initialized (4x PCNT)
+I (648) vofa: VOFA+ FireWater telemetry on J10 UART0: 115200-8N1
+I (718) cps_log: SPIFFS log storage ready: 8534/956561 bytes used
+I (718) speed_pid: Dual-wheel PID ready (50 ms control, 25 ms CPS samples)
+I (718) chassis_action: Loaded saved IMU spin calibration
+I (718) imu: LSM6DS3TR-C ready: I2C0 SDA=GPIO5 SCL=GPIO6 addr=0x6A, 104 Hz
+I (718) robot_chassis: Keep robot still: refreshing IMU gyro zero bias for spin actions
+I (718) chassis_action: Motor outputs low; waiting 1500 ms for IMU calibration settle
+I (2508) chassis_action: IMU stationary check passed; collecting 100 bias samples
+I (3508) chassis_action: IMU spin calibration saved (100 stationary samples)
+W (3508) ledc: GPIO 3 is not usable, maybe conflict with others
+I (3508) imu_heater: IMU heater started on GPIO3: target 40.0 C, max duty 60%
+I (3508) servo: Two servos initialized (50 Hz); PWM off until commanded
+I (3508) rgb_led: WS2813 strip initialized on GPIO40 (10 pixels)
+I (3508) battery: Battery ADC ready on GPIO10
+
+Type 'help' to get the list of commands.
+Use UP/DOWN arrows to navigate through command history.
+Press TAB when typing command name to auto-complete.
+
+Your terminal application does not support escape sequences.
+
+Line editing and history features are disabled.
+
+On Windows, try using Windows Terminal or Putty instead.
+robot>  I (4508) BLE_INIT: BT controller compile version [51d9dfd]
+I (4508) BLE_INIT: Using main XTAL as clock source
+I (4508) BLE_INIT: Feature Config, ADV:1, BLE_50:1, DTM:1, SCAN:1, CCA:0, SMP:1, CONNECT:1
+I (4518) BLE_INIT: Bluetooth MAC: e8:3d:c1:fb:f0:b2
+I (4518) phy_init: phy_version 712,87e8c20e,Apr 13 2026,18:51:10
+I (4588) ble_motor: No saved BLE name; advertising as XIAO-Robot-Kit-F0B2 (set one with 'btname set <name>')
+I (4598) NimBLE: GAP procedure initiated: stop advertising.
+
+I (4598) ble_motor: BLE address: e8:3d:c1:fb:f0:b2
+I (4598) ble_motor: BLE device name: XIAO-Robot-Kit-F0B2 (default from MAC)
+I (4598) NimBLE: GAP procedure initiated: advertise; 
+I (4598) NimBLE: disc_mode=2
+I (4598) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=0 adv_itvl_max=0
+I (4608) NimBLE: 
+
+I (4608) ble_motor: Advertising as XIAO-Robot-Kit-F0B2 (general discoverable, connectable)
+I (4608) robot_chassis: USB shell: idf.py -p /dev/ttyACM0 monitor
+I (4608) robot_chassis: BLE device name: XIAO-Robot-Kit-F0B2 (default from MAC)
+I (4608) robot_chassis: BLE shares the shell command set plus M|left|right|$; rename with 'btname set <name>'
+I (4608) robot_chassis: Type 'help' for commands; use stop to halt motion
+I (4608) main_task: Returned from app_main()
+I (4968) ble_motor: Central connected (handle=1)
+I (5448) ble_motor: Notifications enabled for handle=16
+I (5528) ble_motor: Sticky protocol: V|1
+I (5528) NimBLE: GATT procedure initiated: notify; 
+I (5528) NimBLE: att_handle=16
+

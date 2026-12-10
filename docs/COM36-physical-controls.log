@@ -1,0 +1,133 @@
+I (98260) ble_motor: Sticky protocol: K|8
+I (98260) NimBLE: GATT procedure initiated: notify; 
+I (98260) NimBLE: att_handle=16
+
+I (98660) ble_motor: Sticky protocol: F|9|0
+I (98660) NimBLE: GATT procedure initiated: notify; 
+I (98660) NimBLE: att_handle=16
+
+I (98900) ble_motor: Sticky protocol: K|10
+I (98900) NimBLE: GATT procedure initiated: notify; 
+I (98900) NimBLE: att_handle=16
+
+I (100820) ble_motor: Sticky protocol: F|11|0
+I (100820) NimBLE: GATT procedure initiated: notify; 
+I (100820) NimBLE: att_handle=16
+
+I (105620) ble_motor: Sticky protocol: K|12
+I (105620) NimBLE: GATT procedure initiated: notify; 
+I (105620) NimBLE: att_handle=16
+
+I (107560) arm_action: wave_hand complete
+I (107580) ble_motor: Sticky protocol: F|12|0
+I (107580) NimBLE: GATT procedure initiated: notify; 
+I (107580) NimBLE: att_handle=16
+
+I (108380) ble_motor: Sticky protocol: K|13
+I (108380) NimBLE: GATT procedure initiated: notify; 
+I (108380) NimBLE: att_handle=16
+
+I (110340) arm_action: handshake complete
+I (110340) ble_motor: Sticky protocol: F|13|0
+I (110340) NimBLE: GATT procedure initiated: notify; 
+I (110340) NimBLE: att_handle=16
+
+I (110580) ble_motor: Sticky protocol: K|14
+I (110580) NimBLE: GATT procedure initiated: notify; 
+I (110580) NimBLE: att_handle=16
+
+I (112520) arm_action: wave_hand complete
+I (112540) ble_motor: Sticky protocol: F|14|0
+I (112540) NimBLE: GATT procedure initiated: notify; 
+I (112540) NimBLE: att_handle=16
+
+I (114900) ble_motor: Sticky protocol: K|15
+I (114900) NimBLE: GATT procedure initiated: notify; 
+I (114900) NimBLE: att_handle=16
+
+I (116840) arm_action: wave_hand complete
+I (116860) ble_motor: Sticky protocol: F|15|0
+I (116860) NimBLE: GATT procedure initiated: notify; 
+I (116860) NimBLE: att_handle=16
+
+I (118860) ble_motor: Sticky protocol: K|16
+I (118860) NimBLE: GATT procedure initiated: notify; 
+I (118860) NimBLE: att_handle=16
+
+I (118980) ble_motor: Sticky protocol: F|17|0
+I (118980) NimBLE: GATT procedure initiated: notify; 
+I (118980) NimBLE: att_handle=16
+
+I (119140) ble_motor: Sticky protocol: K|18
+I (119140) NimBLE: GATT procedure initiated: notify; 
+I (119140) NimBLE: att_handle=16
+
+I (119260) ble_motor: Sticky protocol: F|19|0
+I (119260) NimBLE: GATT procedure initiated: notify; 
+I (119260) NimBLE: att_handle=16
+
+I (119620) ble_motor: Sticky protocol: K|20
+I (119620) NimBLE: GATT procedure initiated: notify; 
+I (119620) NimBLE: att_handle=16
+
+I (119780) ble_motor: Sticky protocol: F|21|0
+I (119780) NimBLE: GATT procedure initiated: notify; 
+I (119780) NimBLE: att_handle=16
+
+I (120260) ble_motor: Sticky protocol: K|22
+I (120260) NimBLE: GATT procedure initiated: notify; 
+I (120260) NimBLE: att_handle=16
+
+I (120900) ble_motor: Sticky protocol: F|23|0
+I (120900) NimBLE: GATT procedure initiated: notify; 
+I (120900) NimBLE: att_handle=16
+
+I (123220) ble_motor: Sticky protocol: K|24
+I (123220) NimBLE: GATT procedure initiated: notify; 
+I (123220) NimBLE: att_handle=16
+
+I (123340) ble_motor: Sticky protocol: F|25|0
+I (123340) NimBLE: GATT procedure initiated: notify; 
+I (123340) NimBLE: att_handle=16
+
+I (123460) ble_motor: Sticky protocol: K|26
+I (123460) NimBLE: GATT procedure initiated: notify; 
+I (123460) NimBLE: att_handle=16
+
+I (123540) ble_motor: Sticky protocol: F|27|0
+I (123540) NimBLE: GATT procedure initiated: notify; 
+I (123540) NimBLE: att_handle=16
+
+
+robot>  status
+Firmware v1.0
+Motor mapping (GC9112 IN1/IN2):
+  M1 LEFT (J8)  : IN1=GPIO2 IN2=GPIO3, polarity=normal, command=0%
+  M2 RIGHT (J9) : IN1=GPIO11 IN2=GPIO12, polarity=inverted, command=0%
+Sticky V1 drive lease: 450 ms; USB and legacy BLE use explicit stop
+Speed PID: idle
+Chassis action: idle
+Spin IMU calibration: saved
+Encoders:
+  M1 RIGHT encoder (A=GPIO4 B=GPIO41, pull-up): count=32
+  M2 LEFT  encoder (A=GPIO13 B=GPIO9, pull-up): count=33
+Battery: 8.402 V (8402 mV); ADC GPIO10 raw=2287 1939 mV
+Servos:
+  SERVO1 RIGHT (J1)  (GPIO42): 0 deg
+  SERVO2 LEFT (J5)   (GPIO8): 180 deg
+Arm action: idle
+IMU: LSM6DS3TR-C ready, WHO_AM_I=0x6A
+  I2C0 GPIO5(SDA) GPIO6(SCL), address 0x6A, 400 kHz
+  accel: 104 Hz, +/-2 g; gyro: 104 Hz, +/-500 dps
+  INT1 is not routed to ESP32 on this board revision; polling is active
+IMU heater: temp=40.042 C, filtered=40.150 C, target=40.000 C, duty=13.8%
+IMU spin log: stopped, 0/1200 samples
+BLE device: XIAO-Robot-Kit-F0B2 (default from MAC)
+robot>  I (123620) ble_motor: Sticky protocol: K|28
+I (123620) NimBLE: GATT procedure initiated: notify; 
+I (123620) NimBLE: att_handle=16
+
+I (123820) ble_motor: Sticky protocol: F|29|0
+I (123820) NimBLE: GATT procedure initiated: notify; 
+I (123820) NimBLE: att_handle=16
+

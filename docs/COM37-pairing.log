@@ -1,0 +1,37 @@
+I (199539) NimBLE: GAP procedure initiated: discovery; 
+I (199539) NimBLE: own_addr_type=0 filter_policy=0 passive=0 limited=0 filter_duplicates=0 
+I (199541) NimBLE: duration=5000ms
+I (199544) NimBLE: 
+
+I (205047) NimBLE: GAP procedure initiated: discovery; 
+I (205048) NimBLE: own_addr_type=0 filter_policy=0 passive=0 limited=0 filter_duplicates=0 
+I (205049) NimBLE: duration=5000ms
+I (205053) NimBLE: 
+
+I (205067) NimBLE: GAP procedure initiated: connect; 
+I (205067) NimBLE: peer_addr_type=0 peer_addr=
+I (205067) NimBLE: e8:3d:c1:fb:f0:b2
+I (205068) NimBLE:  scan_itvl=16 scan_window=16 itvl_min=16 itvl_max=32 latency=0 supervision_timeout=100 min_ce_len=0 max_ce_len=768 own_addr_type=0
+I (205081) NimBLE: 
+
+I (205091) sticky_battery: Read success: 62%
+I (205179) NimBLE: GATT procedure initiated: discover service by uuid; uuid=
+I (205179) NimBLE: a2f39c10-7e4b-4d21-8a61-0f3bc9d15001
+I (205180) NimBLE: 
+
+I (205338) NimBLE: GATT procedure initiated: discover characteristics by uuid; 
+I (205339) NimBLE: start_handle=14 end_handle=17 uuid=
+I (205340) NimBLE: a2f39c11-7e4b-4d21-8a61-0f3bc9d15001
+I (205344) NimBLE: 
+
+I (205538) NimBLE: GATT procedure initiated: discover all descriptors; 
+I (205539) NimBLE: chr_val_handle=16 end_handle=17
+
+I (205618) NimBLE: GATT procedure initiated: write; 
+I (205619) NimBLE: att_handle=17 len=2
+
+I (205698) NimBLE: GATT procedure initiated: write no rsp; 
+I (205699) NimBLE: att_handle=16 len=3
+
+I (205778) robot_link: Connected to XIAO-Robot-Kit-F0B2 (robot protocol V1)
+I (221630) sticky_battery: Read success: 62%

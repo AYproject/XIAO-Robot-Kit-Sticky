@@ -1,0 +1,20 @@
+I (117421) sticky_battery: Read success: 62%
+I (133867) sticky_battery: Read success: 62%
+I (138488) sticky_voice: Detected command 1 (score 0.19)
+I (138489) NimBLE: GATT procedure initiated: write no rsp; 
+I (138490) NimBLE: att_handle=16 len=6
+
+I (138538) sticky_robot: Robot accepted K|32
+I (140458) sticky_robot: Robot result F|32|0
+I (144228) sticky_voice: Detected command 1 (score 0.21)
+I (144229) NimBLE: GATT procedure initiated: write no rsp; 
+I (144229) NimBLE: att_handle=16 len=6
+
+I (144298) sticky_robot: Robot accepted K|33
+I (146218) sticky_robot: Robot result F|33|0
+I (149539) sticky_voice: Detected command 8 (score 0.30)
+I (149540) NimBLE: GATT procedure initiated: write no rsp; 
+I (149540) NimBLE: att_handle=16 len=6
+
+I (149545) sticky_battery: Read success: 62%
+I (149618) sticky_robot: Robot accepted K|34

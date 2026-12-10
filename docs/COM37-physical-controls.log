@@ -1,0 +1,166 @@
+I (40015) NimBLE: GATT procedure initiated: write no rsp; 
+I (40015) NimBLE: att_handle=16 len=9
+
+I (40018) sticky_battery: Read success: 62%
+I (40058) sticky_robot: Robot accepted K|8
+I (40134) NimBLE: GATT procedure initiated: write no rsp; 
+I (40134) NimBLE: att_handle=16 len=9
+
+I (40255) NimBLE: GATT procedure initiated: write no rsp; 
+I (40255) NimBLE: att_handle=16 len=9
+
+I (40376) NimBLE: GATT procedure initiated: write no rsp; 
+I (40376) NimBLE: att_handle=16 len=9
+
+I (40407) NimBLE: GATT procedure initiated: write no rsp; 
+I (40407) NimBLE: att_handle=16 len=3
+
+I (40458) sticky_robot: Robot result F|9|0
+I (40645) NimBLE: GATT procedure initiated: write no rsp; 
+I (40645) NimBLE: att_handle=16 len=10
+
+I (40698) sticky_robot: Robot accepted K|10
+I (40773) NimBLE: GATT procedure initiated: write no rsp; 
+I (40773) NimBLE: att_handle=16 len=10
+
+I (40894) NimBLE: GATT procedure initiated: write no rsp; 
+I (40894) NimBLE: att_handle=16 len=10
+
+I (41015) NimBLE: GATT procedure initiated: write no rsp; 
+I (41015) NimBLE: att_handle=16 len=10
+
+I (41136) NimBLE: GATT procedure initiated: write no rsp; 
+I (41136) NimBLE: att_handle=16 len=10
+
+I (41257) NimBLE: GATT procedure initiated: write no rsp; 
+I (41257) NimBLE: att_handle=16 len=10
+
+I (41378) NimBLE: GATT procedure initiated: write no rsp; 
+I (41378) NimBLE: att_handle=16 len=10
+
+I (41499) NimBLE: GATT procedure initiated: write no rsp; 
+I (41499) NimBLE: att_handle=16 len=10
+
+I (41620) NimBLE: GATT procedure initiated: write no rsp; 
+I (41620) NimBLE: att_handle=16 len=10
+
+I (41741) NimBLE: GATT procedure initiated: write no rsp; 
+I (41741) NimBLE: att_handle=16 len=10
+
+I (41862) NimBLE: GATT procedure initiated: write no rsp; 
+I (41862) NimBLE: att_handle=16 len=10
+
+I (41983) NimBLE: GATT procedure initiated: write no rsp; 
+I (41983) NimBLE: att_handle=16 len=10
+
+I (42104) NimBLE: GATT procedure initiated: write no rsp; 
+I (42104) NimBLE: att_handle=16 len=10
+
+I (42225) NimBLE: GATT procedure initiated: write no rsp; 
+I (42225) NimBLE: att_handle=16 len=10
+
+I (42346) NimBLE: GATT procedure initiated: write no rsp; 
+I (42346) NimBLE: att_handle=16 len=10
+
+I (42467) NimBLE: GATT procedure initiated: write no rsp; 
+I (42467) NimBLE: att_handle=16 len=10
+
+I (42543) NimBLE: GATT procedure initiated: write no rsp; 
+I (42543) NimBLE: att_handle=16 len=4
+
+I (42618) sticky_robot: Robot result F|11|0
+I (47365) NimBLE: GATT procedure initiated: write no rsp; 
+I (47365) NimBLE: att_handle=16 len=6
+
+I (47418) sticky_robot: Robot accepted K|12
+I (49338) sticky_robot: Robot result F|12|0
+I (50125) NimBLE: GATT procedure initiated: write no rsp; 
+I (50125) NimBLE: att_handle=16 len=6
+
+I (50178) sticky_robot: Robot accepted K|13
+I (52098) sticky_robot: Robot result F|13|0
+I (52315) NimBLE: GATT procedure initiated: write no rsp; 
+I (52315) NimBLE: att_handle=16 len=6
+
+I (52378) sticky_robot: Robot accepted K|14
+I (54298) sticky_robot: Robot result F|14|0
+I (55062) sticky_battery: Read success: 62%
+I (56635) NimBLE: GATT procedure initiated: write no rsp; 
+I (56635) NimBLE: att_handle=16 len=6
+
+I (56698) sticky_robot: Robot accepted K|15
+I (58618) sticky_robot: Robot result F|15|0
+I (60595) NimBLE: GATT procedure initiated: write no rsp; 
+I (60595) NimBLE: att_handle=16 len=11
+
+I (60658) sticky_robot: Robot accepted K|16
+I (60719) NimBLE: GATT procedure initiated: write no rsp; 
+I (60719) NimBLE: att_handle=16 len=4
+
+I (60778) sticky_robot: Robot result F|17|0
+I (60895) NimBLE: GATT procedure initiated: write no rsp; 
+I (60895) NimBLE: att_handle=16 len=10
+
+I (60938) sticky_robot: Robot accepted K|18
+I (60999) NimBLE: GATT procedure initiated: write no rsp; 
+I (60999) NimBLE: att_handle=16 len=4
+
+I (61058) sticky_robot: Robot result F|19|0
+I (61375) NimBLE: GATT procedure initiated: write no rsp; 
+I (61375) NimBLE: att_handle=16 len=10
+
+I (61418) sticky_robot: Robot accepted K|20
+I (61509) NimBLE: GATT procedure initiated: write no rsp; 
+I (61509) NimBLE: att_handle=16 len=4
+
+I (61578) sticky_robot: Robot result F|21|0
+I (62005) NimBLE: GATT procedure initiated: write no rsp; 
+I (62005) NimBLE: att_handle=16 len=10
+
+I (62058) sticky_robot: Robot accepted K|22
+I (62134) NimBLE: GATT procedure initiated: write no rsp; 
+I (62134) NimBLE: att_handle=16 len=10
+
+I (62255) NimBLE: GATT procedure initiated: write no rsp; 
+I (62255) NimBLE: att_handle=16 len=10
+
+I (62376) NimBLE: GATT procedure initiated: write no rsp; 
+I (62376) NimBLE: att_handle=16 len=10
+
+I (62497) NimBLE: GATT procedure initiated: write no rsp; 
+I (62497) NimBLE: att_handle=16 len=10
+
+I (62618) NimBLE: GATT procedure initiated: write no rsp; 
+I (62618) NimBLE: att_handle=16 len=4
+
+I (62738) sticky_robot: Robot result F|23|0
+I (64945) NimBLE: GATT procedure initiated: write no rsp; 
+I (64945) NimBLE: att_handle=16 len=10
+
+I (65018) sticky_robot: Robot accepted K|24
+I (65064) NimBLE: GATT procedure initiated: write no rsp; 
+I (65064) NimBLE: att_handle=16 len=10
+
+I (65095) NimBLE: GATT procedure initiated: write no rsp; 
+I (65095) NimBLE: att_handle=16 len=4
+
+I (65138) sticky_robot: Robot result F|25|0
+I (65185) NimBLE: GATT procedure initiated: write no rsp; 
+I (65185) NimBLE: att_handle=16 len=10
+
+I (65258) sticky_robot: Robot accepted K|26
+I (65289) NimBLE: GATT procedure initiated: write no rsp; 
+I (65289) NimBLE: att_handle=16 len=4
+
+I (65338) sticky_robot: Robot result F|27|0
+I (65365) NimBLE: GATT procedure initiated: write no rsp; 
+I (65365) NimBLE: att_handle=16 len=10
+
+I (65418) sticky_robot: Robot accepted K|28
+I (65493) NimBLE: GATT procedure initiated: write no rsp; 
+I (65493) NimBLE: att_handle=16 len=10
+
+I (65554) NimBLE: GATT procedure initiated: write no rsp; 
+I (65554) NimBLE: att_handle=16 len=4
+
+I (65618) sticky_robot: Robot result F|29|0

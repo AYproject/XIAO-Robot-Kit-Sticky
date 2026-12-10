@@ -1,0 +1,2 @@
+I (123432) sticky_battery: Read success: 100% (4187 mV, +0.0 mA, ext_pwr=1)
+I (123443) sticky_sht40: Read success: temperature=26.73 C, humidity=52.39 %

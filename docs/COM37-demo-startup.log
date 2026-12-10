@@ -1,0 +1,110 @@
+I (1204) gpio: GPIO[16]| InputEn: 0| OutputEn: 1| OpenDrain: 0| Pullup: 0| Pulldown: 0| Intr:0 
+I (1204) gpio: GPIO[17]| InputEn: 0| OutputEn: 1| OpenDrain: 0| Pullup: 0| Pulldown: 0| Intr:0 
+I (1210) gpio: GPIO[18]| InputEn: 1| OutputEn: 0| OpenDrain: 0| Pullup: 0| Pulldown: 0| Intr:0 
+I (1250) sticky_display: Detected e-paper controller: SSD1677
+I (1264) sticky_sht40: Read success: temperature=27.17 C, humidity=65.03 %
+I (1264) sticky_display: Waveform temperature: SHT40 27.2 C
+I (1265) gpio: GPIO[38]| InputEn: 0| OutputEn: 1| OpenDrain: 0| Pullup: 0| Pulldown: 0| Intr:0 
+I (1275) sticky_microphone: Initialized: 16kHz, 16-bit mono PDM
+I (1280) MODEL_LOADER: The storage free size is 23872 KB
+I (1284) MODEL_LOADER: The partition size is 6144 KB
+I (1289) MODEL_LOADER: Successfully load srmodels
+Build fst from commands.
+Quantized MultiNet6:rnnt_ctc_1.0, name:mn6_cn, (Oct 17 2025 17:48:44)
+Quantized MultiNet6 search method: 2, time out:4.5 s
+Build fst from commands.
+I (2994) sticky_voice: Offline voice available: mn6_cn, frame 512, PSRAM free 3851300
+I (2995) gpio: GPIO[5]| InputEn: 1| OutputEn: 0| OpenDrain: 0| Pullup: 1| Pulldown: 0| Intr:0 
+I (2999) button: IoT Button Version: 4.1.6
+I (3003) gpio: GPIO[6]| InputEn: 1| OutputEn: 0| OpenDrain: 0| Pullup: 1| Pulldown: 0| Intr:0 
+I (3011) sticky_battery: Initialized: I2C address=0x55
+I (3016) gpio: GPIO[4]| InputEn: 1| OutputEn: 0| OpenDrain: 0| Pullup: 1| Pulldown: 0| Intr:0 
+I (3017) sticky_battery: Read success: 62%
+I (3142) gpio: GPIO[42]| InputEn: 0| OutputEn: 1| OpenDrain: 0| Pullup: 0| Pulldown: 0| Intr:0 
+I (3563) sticky_touch: GT911 ready: sensor=480x800 display=800x480 address=0x14
+I (3577) BLE_INIT: BT controller compile version [b7de11e]
+I (3577) BLE_INIT: Using main XTAL as clock source
+I (3578) BLE_INIT: Feature Config, ADV:1, BLE_50:1, DTM:1, SCAN:1, CCA:0, SMP:1, CONNECT:1
+I (3584) BLE_INIT: Bluetooth MAC: e8:3d:c1:fc:79:a2
+I (3589) phy_init: phy_version 711,97bcf0a2,Aug 25 2025,19:04:10
+W (3595) phy_init: failed to load RF calibration data (0xffffffff), falling back to full calibration
+I (3641) phy_init: Saving new calibration data due to checksum failure or outdated calibration data, mode(2)
+I (3660) robot_link: Looking for XIAO-Robot-Kit-F0B2
+I (3661) main_task: Returned from app_main()
+I (3761) NimBLE: GAP procedure initiated: discovery; 
+I (3761) NimBLE: own_addr_type=0 filter_policy=0 passive=0 limited=0 filter_duplicates=0 
+I (3763) NimBLE: duration=5000ms
+I (3766) NimBLE: 
+
+I (4132) NimBLE: GAP procedure initiated: connect; 
+I (4132) NimBLE: peer_addr_type=0 peer_addr=
+I (4132) NimBLE: e8:3d:c1:fb:f0:b2
+I (4133) NimBLE:  scan_itvl=16 scan_window=16 itvl_min=16 itvl_max=32 latency=0 supervision_timeout=100 min_ce_len=0 max_ce_len=768 own_addr_type=0
+I (4145) NimBLE: 
+
+I (4259) NimBLE: GATT procedure initiated: discover service by uuid; uuid=
+I (4259) NimBLE: a2f39c10-7e4b-4d21-8a61-0f3bc9d15001
+I (4259) NimBLE: 
+
+I (4418) NimBLE: GATT procedure initiated: discover characteristics by uuid; 
+I (4419) NimBLE: start_handle=14 end_handle=17 uuid=
+I (4419) NimBLE: a2f39c11-7e4b-4d21-8a61-0f3bc9d15001
+I (4424) NimBLE: 
+
+I (4578) NimBLE: GATT procedure initiated: discover all descriptors; 
+I (4579) NimBLE: chr_val_handle=16 end_handle=17
+
+I (4658) NimBLE: GATT procedure initiated: write; 
+I (4659) NimBLE: att_handle=17 len=2
+
+I (4738) NimBLE: GATT procedure initiated: write no rsp; 
+I (4739) NimBLE: att_handle=16 len=3
+
+I (4818) NimBLE: GAP procedure initiated: terminate connection; conn_handle=1 hci_reason=19
+
+I (9859) NimBLE: GAP procedure initiated: discovery; 
+I (9859) NimBLE: own_addr_type=0 filter_policy=0 passive=0 limited=0 filter_duplicates=0 
+I (9861) NimBLE: duration=5000ms
+I (9863) NimBLE: 
+
+I (10315) NimBLE: GAP procedure initiated: connect; 
+I (10315) NimBLE: peer_addr_type=0 peer_addr=
+I (10315) NimBLE: e8:3d:c1:fb:f0:b2
+I (10316) NimBLE:  scan_itvl=16 scan_window=16 itvl_min=16 itvl_max=32 latency=0 supervision_timeout=100 min_ce_len=0 max_ce_len=768 own_addr_type=0
+I (10329) NimBLE: 
+
+I (10499) NimBLE: GATT procedure initiated: discover service by uuid; uuid=
+I (10499) NimBLE: a2f39c10-7e4b-4d21-8a61-0f3bc9d15001
+I (10500) NimBLE: 
+
+I (10658) NimBLE: GATT procedure initiated: discover characteristics by uuid; 
+I (10659) NimBLE: start_handle=14 end_handle=17 uuid=
+I (10659) NimBLE: a2f39c11-7e4b-4d21-8a61-0f3bc9d15001
+I (10664) NimBLE: 
+
+I (10858) NimBLE: GATT procedure initiated: discover all descriptors; 
+I (10859) NimBLE: chr_val_handle=16 end_handle=17
+
+I (10938) NimBLE: GATT procedure initiated: write; 
+I (10939) NimBLE: att_handle=17 len=2
+
+I (11018) NimBLE: GATT procedure initiated: write no rsp; 
+I (11019) NimBLE: att_handle=16 len=3
+
+I (11098) NimBLE: GAP procedure initiated: terminate connection; conn_handle=1 hci_reason=19
+
+I (16139) NimBLE: GAP procedure initiated: discovery; 
+I (16139) NimBLE: own_addr_type=0 filter_policy=0 passive=0 limited=0 filter_duplicates=0 
+I (16141) NimBLE: duration=5000ms
+I (16144) NimBLE: 
+
+I (16217) NimBLE: GAP procedure initiated: connect; 
+I (16217) NimBLE: peer_addr_type=0 peer_addr=
+I (16217) NimBLE: e8:3d:c1:fb:f0:b2
+I (16218) NimBLE:  scan_itvl=16 scan_window=16 itvl_min=16 itvl_max=32 latency=0 supervision_timeout=100 min_ce_len=0 max_ce_len=768 own_addr_type=0
+I (16231) NimBLE: 
+
+I (16339) NimBLE: GATT procedure initiated: discover service by uuid; uuid=
+I (16339) NimBLE: a2f39c10-7e4b-4d21-8a61-0f3bc9d15001
+I (16339) NimBLE: 
+
