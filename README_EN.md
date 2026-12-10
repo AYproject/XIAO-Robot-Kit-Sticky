@@ -2,6 +2,8 @@
 
 [中文](README.md) | English
 
+![Sticky × XIAO Robot Kit Demo](docs/preview/sticky-robot-demo.jpg)
+
 reTerminal Sticky connects directly over BLE to the production XIAO Robot Kit mecha rover. The controller Sticky provides three control modes — touch remote driving, preset actions, and hold-to-talk offline Chinese voice commands — while a second vertically mounted Sticky serves as the expressive mecha robot head. All control, expression rendering, and voice recognition run standalone on the devices.
 
 | Project | Connection | Build Environment |

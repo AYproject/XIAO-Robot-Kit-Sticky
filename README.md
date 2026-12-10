@@ -2,6 +2,8 @@
 
 中文 | [English](README_EN.md)
 
+![Sticky × XIAO Robot Kit 实机效果](docs/preview/sticky-robot-demo.jpg)
+
 reTerminal Sticky 通过 BLE 直连发布会版机甲小车。Sticky 提供触控遥控、预设动作和按住 AI 键说中文命令三种入口。运行时由两台设备独立完成控制和识别。
 
 | 工程 | 连线 | 编译环境 |
